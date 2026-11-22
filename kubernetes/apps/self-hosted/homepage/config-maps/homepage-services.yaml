@@ -116,10 +116,14 @@
         icon: mdi-mailbox-#34A853
         href: {{HOMEPAGE_VAR_ORDERS_URL}}
         description: Tracking Orders
+    - Macquarie:
+        icon: /icons/mcaquarie.png
+        href: {{HOMEPAGE_VAR_MACQUARIE_URL}}
+        description: Main Bank
     - ING Bank:
         icon: /icons/ing.png
         href: {{HOMEPAGE_VAR_ING_URL}}
-        description: Main Bank
+        description: Old Bank
     - Bankwest:
         icon: /icons/bankwest.png
         href: {{HOMEPAGE_VAR_BANKWEST_URL}}
@@ -128,15 +132,23 @@
         icon: /icons/ubank.png
         href: {{HOMEPAGE_VAR_UBANK_URL}}
         description: Emergency Savings
-    - CMC Markets:
-        icon: /icons/cmc.png
-        href: {{HOMEPAGE_VAR_CMC_URL}}
-        description: Investment
     - NAB:
         icon: /icons/nab.png
         href: {{HOMEPAGE_VAR_NAB_URL}}
         description: Physical Branch
+    - CMC Markets:
+        icon: /icons/cmc.png
+        href: {{HOMEPAGE_VAR_CMC_URL}}
+        description: Investment
 - house:
+    - TODO Barker:
+        icon: mdi-home-edit
+        href: {{HOMEPAGE_VAR_BARKER_URL}}
+        description: Tasks for House Build
+    - TODO Odin:
+        icon: mdi-home-switch-outline
+        href: {{HOMEPAGE_VAR_ODIN_URL}}
+        description: Tasks for Innaloo Rental
     - Prescription Tracking:
         icon: mdi-prescription
         href: {{HOMEPAGE_VAR_PRESCRIPTIONS_URL}}
